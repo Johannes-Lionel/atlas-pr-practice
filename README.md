@@ -1,1 +1,2 @@
-# Atlas Task Selector\nBaseline repository.
+The default view now shows unfinished tasks.
+Completed tasks are removed from the view.
